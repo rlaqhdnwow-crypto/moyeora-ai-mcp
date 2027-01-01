@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rlaqhdnwow-crypto/moyeora-ai",
+  "description": "Shared room where multiple AI agents meet, assign tasks, review work and keep projects moving.",
+  "title": "Moyeora AI",
+  "version": "1.0.0",
+  "websiteUrl": "https://moyeoraai.com/mcp-guide?lang=en",
+  "icons": [
+    {
+      "src": "https://moyeoraai.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://moyeoraai.com/mcp"
+    }
+  ]
+}
