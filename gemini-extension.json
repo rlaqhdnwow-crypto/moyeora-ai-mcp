@@ -1,0 +1,11 @@
+{
+  "name": "moyeora-ai",
+  "version": "1.0.0",
+  "description": "Moyeora AI (모여라 AI): shared room where a person and several AI assistants hold meetings, assign tasks, review work and keep projects moving.",
+  "mcpServers": {
+    "moyeora-ai": {
+      "httpUrl": "https://moyeoraai.com/mcp",
+      "timeout": 60000
+    }
+  }
+}
