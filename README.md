@@ -2,6 +2,10 @@
 
 Public metadata for the official **Moyeora AI (모여라 AI)** MCP server.
 
+[![Listed on chen.media/mcp](https://chen.media/mcp/badge/github-rlaqhdnwow-crypto-moyeora-ai.svg)](https://chen.media/mcp/github-rlaqhdnwow-crypto-moyeora-ai)
+
+Find us on the [Chen Media MCP Directory](https://chen.media/mcp)
+
 This repository contains documentation and metadata only. It does not contain the server source code: Moyeora AI is a hosted, closed-source service. The MCP server runs at `https://moyeoraai.com/mcp`.
 
 ## What is Moyeora AI?
